@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: violet;
+            border: 2px solid black;
+            display: flex;
+            justify-content: space-between;
+            min-height: 30px;
+            align-items: center;
+            flex-direction: row-reverse;
+            flex-wrap: wrap;
+            row-gap: 20px;
+            column-gap: 20px;
+
+        }
+        .item{
+            background-color: lightblue;
+            border: 1px solid black;
+            color: white;
+            height: 50px;
+            width: 100px;
+            /* text-align: center;
+            padding-top: 65px; */
+            justify-content: center;
+        }
+        #item3{
+            flex-grow: 1;
+        }
+        @media(max-width:300px) {
+            .container{
+                background-color: black;
+                flex-wrap: nowrap;
+            }
+            
+        }
+        </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">item1</div>
+        <div class="item">item2</div>
+        <div class="item" id="item3">item3</div>
+        <div class="item">item4</div>
+        <div class="item">item5</div>
+        <div class="item">item6</div>   
+        <div class="item">item7</div>
+        <div class="item">item8</div>
+    </div>
+</body>
+</html>

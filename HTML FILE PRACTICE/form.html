@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="username"> Username:</label>
+        <input type="text" id="username" name="username" required placeholder="Name"><br>
+        <label for="email"> Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Email"><br>
+        <label for="password"> Password:</label>
+        <input type="password" id="password" name="password" required placeholder="Password"><br>
+        <input type="submit" value="Login"> 
+        <p> select programming language:</p>
+        <input type="radio" id="html" name="fav_language" value="HTML">
+<label for="html">HTML</label><br>
+<input type="radio" id="css" name="fav_language" value="CSS">
+<label for="css">CSS</label><br>
+<input type="radio" id="javascript" name="fav_language" value="JavaScript">
+<label for="javascript">JavaScript</label>
+
+    </form>
+    <p> choose state</p>
+    <select name="states" id="states" size="2" >
+        <option value="california" > California</option>
+        <option value="texas"> Texas</option>
+        <option value="florida"> Florida</option>
+        <option value="newyork"> New York</option>
+    </select>
+    <p> choose file</p>
+    <input type="file" id="filebox" name="myfile" multiple accept=".pdf, .docx, image/*">
+    <br>
+    <input type="date" name="databox" id="databox">
+    <br>
+    <input type="color" name="colorbox" id="colorbox">
+    <br>
+    <input type="range" name="rangebox" id="rangebox" min="0" max="100">
+    <br>
+    <input type="search">
+    <br>
+    <input type="tel" name="telbox" id="telbox" placeholder="enter your phone number">
+    <br>
+    <input type="url" name="urlbox" id="urlbox" placeholder="enter your website">
+     <form action="" oninput="result.value = Number(a.value)+Number(b.value)">
+        <input type="range" id="a" value="50"> +
+        <input type="number" id="b" value="50"> =
+        <output name="result" for="a b">100</output>
+      </form>
+      <audio controls loop autoplay>
+        <source src="/images/three-random-tunes-girl-200030.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.</audio>
+        <video controls width="250" >
+            <source src="/images/BigBuckBunny_320x180.mp4" type="video/mp4">
+            Your browser does not support the video tag.   </video>
+        <embed src="/images/maths.pdf" type="application/pdf" width="200" height="300">
+        <object data="/images/mathss.pdf" type="application/pdf" width="200" height="300">
+            <p>Alternative text - include a link <a href="/images/maths.pdf">to the PDF!</a></p>    
+</body>
+
+</html>

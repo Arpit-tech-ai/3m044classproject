@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Structure Diagram</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 700px;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid black;
+            padding: 10px;
+        }
+
+        .ibox {
+            border: 1px solid black;
+            width: 30%;
+            height: 100px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+        }
+
+        .middle {
+            display: flex;
+            border-bottom: 2px solid black;
+        }
+
+        .middle div {
+            border: 1px solid black;
+            width: 50%;
+            height: 80px;
+            text-align: center;
+            line-height: 80px;
+            font-weight: bold;
+        }
+
+        .bottom {
+            display: flex;
+        }
+
+        .bottom div {
+            border: 1px solid black;
+            width: 50%;
+            height: 80px;
+            text-align: center;
+            line-height: 80px;
+            font-weight: bold;
+        }
+
+        .name {
+            text-align: right;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="name">Name Box → Fixed</div>
+
+<div class="container">
+    <div class="top">
+        <div class="ibox">I1</div>
+        <div class="ibox">I2</div>
+        <div class="ibox">I3</div>
+    </div>
+    <div class="middle">
+        <div>Video</div>
+        <div>Receipt</div>
+    </div>
+    <div class="bottom">
+        <div>Address (Clusters / Links)</div>
+        <div>Imprints (List)</div>
+    </div>
+
+</div>
+
+</body>
+</html>
